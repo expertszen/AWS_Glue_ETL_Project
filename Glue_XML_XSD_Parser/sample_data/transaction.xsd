@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="transaction">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="transaction_id" type="xs:int"/>
+        <xs:element name="customer_id" type="xs:int"/>
+        <xs:element name="amount" type="xs:double"/>
+        <xs:element name="transaction_date" type="xs:date"/>
+        <xs:element name="currency" type="xs:string"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

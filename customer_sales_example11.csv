@@ -1,0 +1,21 @@
+id,customer_name,product,amount
+CUST-001,Alice Johnson,Keyboard,2104
+CUST-002,Diana Ross,Laptop,1484
+CUST-003,Alice Johnson,Laptop,787
+CUST-004,John Doe,Mobile,593
+CUST-005,Charlie Brown,Laptop,1268
+CUST-006,Alice Johnson,Tablet,1720
+CUST-007,Bob Williams,Mobile,1020
+CUST-008,Charlie Brown,Keyboard,618
+CUST-009,Diana Ross,Keyboard,2360
+CUST-010,John Doe,Mobile,1994
+CUST-011,Alice Johnson,Laptop,1703
+CUST-012,Alice Johnson,Laptop,1637
+CUST-013,Charlie Brown,Tablet,2049
+CUST-014,Alice Johnson,Headphones,1470
+CUST-015,John Doe,Keyboard,2737
+CUST-016,Jane Smith,Laptop,2733
+CUST-017,John Doe,Tablet,1696
+CUST-018,Bob Williams,Monitor,1130
+CUST-019,Jane Smith,Keyboard,1738
+CUST-020,Diana Ross,Keyboard,2400

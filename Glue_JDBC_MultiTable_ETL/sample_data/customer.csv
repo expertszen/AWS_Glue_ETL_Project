@@ -1,0 +1,11 @@
+customer_id,name,email,status
+1,Customer 1,cust1@example.com,INACTIVE
+2,Customer 2,cust2@example.com,ACTIVE
+3,Customer 3,cust3@example.com,INACTIVE
+4,Customer 4,cust4@example.com,ACTIVE
+5,Customer 5,cust5@example.com,INACTIVE
+6,Customer 6,cust6@example.com,ACTIVE
+7,Customer 7,cust7@example.com,INACTIVE
+8,Customer 8,cust8@example.com,ACTIVE
+9,Customer 9,cust9@example.com,INACTIVE
+10,Customer 10,cust10@example.com,ACTIVE
